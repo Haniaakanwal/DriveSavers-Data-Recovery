@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api-fmi/:path*",
+      "destination": "https://fm.idiosol.com/:path*"
+    }
+  ]
+}
